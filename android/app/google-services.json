@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "17422384452",
+    "project_id": "fire-base-2499f",
+    "storage_bucket": "fire-base-2499f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17422384452:android:d0cb1ebc1c405a3313eb11",
+        "android_client_info": {
+          "package_name": "my.edu.tarc.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyNc0DvuHk-xbH6S-qGQBMeti6J8dnAdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
